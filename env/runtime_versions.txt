@@ -1,0 +1,43 @@
+========== SCRFD310 ==========
+python = /opt/conda/envs/scrfd310/bin/python
+version = 3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]
+torch = ModuleNotFoundError("No module named 'torch'")
+diffusers = ModuleNotFoundError("No module named 'diffusers'")
+transformers = ModuleNotFoundError("No module named 'transformers'")
+onnxruntime = 1.23.2
+ORT providers = ['TensorrtExecutionProvider', 'CUDAExecutionProvider', 'CPUExecutionProvider']
+
+========== SDXL / BASE ==========
+python = /opt/conda/bin/python
+version = 3.11.14 | packaged by conda-forge | (main, Oct 13 2025, 14:09:32) [GCC 14.3.0]
+torch = 2.9.0+cu128
+torch CUDA = 12.8
+CUDA usable = True
+GPU = NVIDIA GeForce RTX 3090
+diffusers = 0.38.0
+transformers = 5.12.1
+onnxruntime = ModuleNotFoundError("No module named 'onnxruntime'")
+
+========== NVIDIA ==========
+Sun Aug 30 01:13:06 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.119.02             Driver Version: 580.119.02     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3090        On  |   00000000:A1:00.0 Off |                  N/A |
+| 30%   32C    P8             23W /  320W |       0MiB /  24576MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+========== FFMPEG ==========

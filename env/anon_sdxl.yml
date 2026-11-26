@@ -1,0 +1,17 @@
+name: anon_sdxl
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pillow
+  - opencv
+  - pip:
+      - diffusers==0.38.0
+      - transformers==5.12.1
+      - accelerate
+      - safetensors
+      - huggingface-hub
